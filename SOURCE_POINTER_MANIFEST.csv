@@ -1,0 +1,5 @@
+shared_source_id,label,url,doi_or_handle,used_by,notes
+transportist-indiana-sound-road-network,Transportist software/data index,https://transportist.org/media/software/,,paper-2009-11 definite; paper-2009-03 not assigned without evidence,Index page for public software/data links.
+transportist-indiana-sound-road-network,Indiana Interurban network and land-use data,https://hdl.handle.net/11299/181332,10.13020/D67C71,paper-2009-11,Public DRUM archive linked by current paper-2009-11 README.
+transportist-indiana-sound-road-network,SOUND simulator/code package,https://hdl.handle.net/11299/181333,10.13020/D6QC7C,paper-2009-11,"The live paper-2009-11 README identifies SOUND, not SONIC, as the simulator."
+transportist-indiana-sound-road-network,Xie-Levinson 2007 test-network archive,https://hdl.handle.net/11299/181336,10.13020/D6C30V,paper-2009-11 related cross-reference,Related public-network archive; not a paper-2009-03 ABM implementation.
